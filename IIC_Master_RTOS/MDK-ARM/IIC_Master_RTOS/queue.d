@@ -1,0 +1,15 @@
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+iic_master_rtos\queue.o: D:\GEEK\ruanjian\KEIL\ARM\ARMCC\include\stdlib.h
+iic_master_rtos\queue.o: D:\GEEK\ruanjian\KEIL\ARM\ARMCC\include\string.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+iic_master_rtos\queue.o: D:\GEEK\ruanjian\KEIL\ARM\ARMCC\include\stddef.h
+iic_master_rtos\queue.o: D:\GEEK\ruanjian\KEIL\ARM\ARMCC\include\stdint.h
+iic_master_rtos\queue.o: ../Core/Inc/FreeRTOSConfig.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+iic_master_rtos\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

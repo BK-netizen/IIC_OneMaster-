@@ -1,0 +1,5 @@
+裸机下实现IIC一主多从
+驱动OLED
+MPU6050
+SDA   PB9
+SCL   PB8
